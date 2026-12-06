@@ -32,18 +32,18 @@ SELECT * FROM Orders;
 
 
 COPY Books(Book_ID,Title,Author,Genre,Published_Year,Price,Stock)
-FROM '/Users/vishalmahto/Desktop/SQL_PROJECT/Books.csv'
+FROM 'address of the file'
 DELIMITER ','
 CSV HEADER;
 
 
 COPY Customers(Customer_ID,Name,Email,Phone,City,Country)
-FROM '/Users/vishalmahto/Desktop/SQL_PROJECT/Customers.csv'
+FROM 'address of the file'
 DELIMITER ','
 CSV HEADER;
 
 COPY Orders(Order_ID,Customer_ID,Book_ID,Order_Date,Quantity,Total_Amount)
-FROM '/Users/vishalmahto/Desktop/SQL_PROJECT/Orders.csv'
+FROM 'address of the file'
 DELIMITER ','
 CSV HEADER;
 
